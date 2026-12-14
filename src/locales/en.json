@@ -1,0 +1,389 @@
+{
+  "meta": {
+    "draftBanner": "Sample Presentation · Draft Content Pending Client Approval"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "approach": "Our Approach",
+    "about": "About Us",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "bookConsultation": "Book a Consultation",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "skipToContent": "Skip to main content"
+  },
+  "hero": {
+    "eyebrow": "Dubai, UAE · Strategic Finance & Business Advisory",
+    "headingLine1": "Make the right move,",
+    "headingLine2": "with a clearer view",
+    "headingLine3": "of your finances.",
+    "subtitle": "We plan and deliver with you: strategy, tax, controls and logistics for mid-sized and family businesses in the UAE.",
+    "primaryCta": "Book a consultation",
+    "secondaryCta": "Explore our services",
+    "scrollCue": "Scroll to explore",
+    "imageAlt": "Sheikh Zayed Road financial corridor and architectural skyline in Dubai, UAE"
+  },
+  "challenges": {
+    "eyebrow": "SOUND FAMILIAR?",
+    "items": [
+      "Month-end takes weeks.",
+      "Cash keeps surprising you.",
+      "Nobody trusts the spreadsheets.",
+      "Corporate Tax feels like a risk."
+    ],
+    "conclusion": "We fix all four.",
+    "imageAlt": "Executive boardroom prepared for strategic financial review"
+  },
+  "outcomes": {
+    "eyebrow": "WHAT CHANGES",
+    "heading": "What you get out of it.",
+    "subtitle": "A finance function that can grow with your business.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Clearer financial visibility"
+      },
+      {
+        "number": "02",
+        "title": "Stronger accountability"
+      },
+      {
+        "number": "03",
+        "title": "Less manual work"
+      },
+      {
+        "number": "04",
+        "title": "Faster reporting"
+      },
+      {
+        "number": "05",
+        "title": "Better informed decisions"
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "WHAT WE DO",
+    "heading": "Where we can help.",
+    "subtitle": "Start with the one that hurts most.",
+    "ctaLabel": "Book a consultation on this service",
+    "items": [
+      {
+        "id": "strategy-finance",
+        "number": "01",
+        "title": "Strategy & Finance",
+        "summary": "Budgets, forecasts, cash and reporting you can rely on. Including AI and automation for your finance team.",
+        "capabilities": [
+          "Strategic CFO advice",
+          "Budgets and forecasts",
+          "Cash flow and working capital",
+          "Finance processes and reporting",
+          "AI and automation"
+        ],
+        "imageAlt": "Senior leadership team reviewing financial forecasts and budgets in a boardroom"
+      },
+      {
+        "id": "governance-controls",
+        "number": "02",
+        "title": "Governance & Controls",
+        "summary": "Clear approvals and checks, so errors are caught early and auditors, banks and investors can rely on your numbers.",
+        "capabilities": [
+          "Internal controls",
+          "Risk management",
+          "Process improvement",
+          "SOX compliance",
+          "Financial reporting controls"
+        ],
+        "imageAlt": "Modern architectural glass and stone corporate towers in Dubai"
+      },
+      {
+        "id": "tax-advisory",
+        "number": "03",
+        "title": "Tax Advisory",
+        "summary": "Tax advisory and transfer pricing first, with UAE Corporate Tax and VAT compliance handled properly alongside.",
+        "capabilities": [
+          "Tax advisory",
+          "Transfer pricing",
+          "Corporate Tax compliance",
+          "VAT registration and returns"
+        ],
+        "imageAlt": "Dubai Downtown corporate architecture representing UAE regulatory and tax structuring"
+      },
+      {
+        "id": "logistics-supply-chain",
+        "number": "04",
+        "title": "Logistics & Supply Chain",
+        "summary": "Lower transport, warehouse and stock costs, with better visibility across your regional supply chain.",
+        "capabilities": [
+          "Process optimisation",
+          "Cost reduction",
+          "Inventory and working capital",
+          "Network and route design",
+          "Supplier and carrier performance",
+          "Logistics automation"
+        ],
+        "imageAlt": "International container terminal and gantry cranes handling freight logistics"
+      }
+    ]
+  },
+  "statement": {
+    "quote": "Your business needs advice that translates into action."
+  },
+  "approach": {
+    "eyebrow": "HOW WE WORK",
+    "heading": "Three steps, start to finish.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "We listen first",
+        "description": "We learn your numbers and agree what matters most."
+      },
+      {
+        "number": "02",
+        "title": "We build it with you",
+        "description": "Tools, processes and workflows, set up with your team."
+      },
+      {
+        "number": "03",
+        "title": "We make it stick",
+        "description": "We train, hand over and check progress. Support stays if you need it."
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "THE TEAM",
+    "heading": "One team on every job.",
+    "draftNote": "Draft figures pending client approval: combined partner experience (50+ years in draft PDF vs. 24+ years in earlier prototype) and illustrative track-record metrics.",
+    "principles": [
+      {
+        "title": "One team",
+        "description": "You are not passed between specialists. The whole team works on your business."
+      },
+      {
+        "title": "Partner-led",
+        "description": "A founding partner leads your work from the first call."
+      },
+      {
+        "title": "Hands-on",
+        "description": "We build it with your team and stay until it runs without us."
+      }
+    ],
+    "metrics": [
+      {
+        "value": "50+",
+        "label": "years of combined finance leadership between the partners",
+        "detail": "Note: combined experience across founding partners (draft figure pending client approval)."
+      },
+      {
+        "value": "5 regions",
+        "label": "Africa, the Middle East, India, Europe, Oceania",
+        "detail": "Regional and international operational experience."
+      }
+    ],
+    "sectorsLabel": "Sector Experience",
+    "sectors": "Automotive, pharmaceutical and heavy industry",
+    "credentialsLabel": "Professional Qualifications",
+    "credentials": "MBA (Finance) · US CMA · CAPM · FPAC · FMVA · M.Phil (Commerce) · UAE Corporate Tax Diploma (PwC Academy Middle East) · London Business School executive education",
+    "imageAlt": "Boardroom collaboration representing Veridion's partner-led advisory approach (stock photography)"
+  },
+  "resource": {
+    "eyebrow": "FREE RESOURCE",
+    "heading": "UAE Corporate Tax & VAT readiness checklist.",
+    "subtitle": "The questions to check before your next registration or filing.",
+    "demoBadge": "Interactive Demonstration",
+    "nameLabel": "Name",
+    "namePlaceholder": "Your full name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "name@company.com",
+    "companyLabel": "Company",
+    "companyPlaceholder": "Company name",
+    "consentLabel": "Send me the checklist and occasional updates from Veridion. I can unsubscribe at any time.",
+    "privacyLink": "Privacy",
+    "submitButton": "Send me the checklist",
+    "submitting": "Preparing preview...",
+    "demoNotice": "Demonstration mode: Checklist PDF delivery and email automation are not connected yet. No email has been sent and no file was downloaded. Connect your CRM or email provider before launch.",
+    "errors": {
+      "nameRequired": "Please enter your name.",
+      "emailRequired": "Please enter your email address.",
+      "emailInvalid": "Please enter a valid email address.",
+      "companyRequired": "Please enter your company name.",
+      "consentRequired": "Please confirm consent to proceed."
+    }
+  },
+  "faq": {
+    "eyebrow": "QUESTIONS",
+    "heading": "Straight answers to common questions.",
+    "items": [
+      {
+        "question": "Who does Veridion work with?",
+        "answer": "Mid-sized and family businesses in the UAE that have outgrown their spreadsheets and want clearer numbers, tighter controls and tax done properly."
+      },
+      {
+        "question": "What happens first?",
+        "answer": "Step one is a 30-minute call with a partner, with no obligation. We listen to your priorities and agree what matters most before any engagement starts."
+      },
+      {
+        "question": "Who will I speak with?",
+        "answer": "A partner, directly. A founding partner leads every engagement, and the whole team works on it with them."
+      },
+      {
+        "question": "Which areas do you cover?",
+        "answer": "Four: strategy and finance (CFO advice, budgets, cash flow, reporting, automation), governance and controls, tax (advisory, transfer pricing, corporate tax and VAT), and logistics."
+      },
+      {
+        "question": "Can you help with UAE Corporate Tax and VAT?",
+        "answer": "Yes: registration, compliance, and structuring questions such as free zone or mainland. One of our partners holds the UAE Corporate Tax Diploma from PwC Academy Middle East, and our free readiness checklist covers the questions to check before your next registration or filing."
+      },
+      {
+        "question": "Do you only advise, or also implement?",
+        "answer": "Both. We build the tools, processes and workflows with your team, help them start using them, and stay until it runs without us."
+      },
+      {
+        "question": "Can you help us use AI in our finance work?",
+        "answer": "Yes. We find the manual work that AI and automation can take over, such as reconciliations, reporting and forecasting, and set it up with your team. A person always reviews the output."
+      },
+      {
+        "question": "Do you support SOX compliance?",
+        "answer": "Yes. We set up and document the controls over your financial reporting, so auditors, banks and investors can rely on your numbers. We cover internal control, process control and SOX together."
+      },
+      {
+        "question": "Do you advise on transfer pricing?",
+        "answer": "Yes. We prepare and review transfer pricing documentation, run benchmarking studies and arm's length pricing analysis, and review intercompany agreements."
+      },
+      {
+        "question": "Do you work with logistics and supply chain companies?",
+        "answer": "Yes. Our focus areas include transportation, warehousing, and distribution costs, inventory management, network design and route optimisation, and logistics automation."
+      },
+      {
+        "question": "Where are you based?",
+        "answer": "Our office is at DSO-IFZA, IFZA Properties, Dubai Silicon Oasis, Dubai, UAE."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "START A CONVERSATION",
+    "heading": "Let's discuss your business priorities.",
+    "subtitle": "Speak directly with a partner. Step one is a 30-minute call, with no obligation.",
+    "emailLabel": "EMAIL",
+    "officeLabel": "OFFICE",
+    "officeAddress": "DSO-IFZA, IFZA Properties, Dubai Silicon Oasis, Dubai, UAE.",
+    "fullNameLabel": "Full name",
+    "fullNamePlaceholder": "Your full name",
+    "companyLabel": "Company name",
+    "companyPlaceholder": "Your company",
+    "workEmailLabel": "Work email",
+    "workEmailPlaceholder": "name@company.com",
+    "serviceLabel": "Service of interest",
+    "serviceOptions": {
+      "strategy-finance": "Strategy & Finance",
+      "governance-controls": "Governance & Controls",
+      "tax-advisory": "Tax Advisory",
+      "logistics-supply-chain": "Logistics & Supply Chain",
+      "general": "General Advisory / Not sure yet"
+    },
+    "messageLabel": "Message",
+    "messagePlaceholder": "Briefly tell us about your business priorities and what you would like to improve...",
+    "consentLabel": "I agree to Veridion using these details only to reply to my enquiry, in line with the",
+    "privacyLink": "Privacy Notice",
+    "submitButton": "Book my consultation",
+    "submitting": "Submitting...",
+    "demoNotice": "Demonstration submission recorded locally: No backend or email integration is configured in this preview build, so your enquiry has not been transmitted. Connect an API or mail handler before production launch.",
+    "errors": {
+      "fullNameRequired": "Please enter your full name.",
+      "companyRequired": "Please enter your company name.",
+      "emailRequired": "Please enter your work email.",
+      "emailInvalid": "Please enter a valid work email address.",
+      "messageRequired": "Please share a brief note on your priorities.",
+      "consentRequired": "Please accept the privacy notice to submit."
+    }
+  },
+  "footer": {
+    "tagline": "Clarity to Decide.\nStrategy to Act.\nTransformation to Succeed.",
+    "navigationTitle": "Navigation",
+    "servicesTitle": "Services",
+    "contactTitle": "Dubai Office",
+    "backToTop": "Back to top",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "copyright": "© 2026 Veridion Strategic Consulting FZCO · DSO-IFZA, IFZA Properties, Dubai Silicon Oasis, Dubai, UAE"
+  },
+  "whatsapp": {
+    "ariaLabel": "Contact Veridion on WhatsApp",
+    "tooltip": "Chat on WhatsApp",
+    "prefillMessage": "Hello Veridion, I would like to discuss your business advisory services.",
+    "demoTitle": "WhatsApp Integration (Demonstration Mode)",
+    "demoBody": "No official WhatsApp Business number is configured yet. Set VITE_WHATSAPP_NUMBER in your environment variables to enable direct wa.me launch.",
+    "demoClose": "Close"
+  },
+  "legal": {
+    "draftBadge": "Draft Legal Text · Pending Client Approval",
+    "closeModal": "Close modal",
+    "privacy": {
+      "title": "Privacy notice",
+      "lastUpdated": "Last updated: 16 November 2026 (Draft)",
+      "intro": "This notice explains what personal data we collect through this website, why we collect it and the choices you have.",
+      "sections": [
+        {
+          "heading": "Who we are",
+          "body": "Veridion Strategic Consulting FZCO (“Veridion”, “we”, “us”) is a finance, tax and logistics advisory firm based at DSO-IFZA, IFZA Properties, Dubai Silicon Oasis, Dubai, UAE. We are responsible for the personal data described in this notice. You can contact us about it at info@veridion-me.com."
+        },
+        {
+          "heading": "What we collect",
+          "body": "We collect only what you choose to send us: Contact form (your name, company, email address and the message you write), Checklist form (your name, email address, company and your consent to receive the checklist and occasional updates), and Emails and calls (whatever you include when you contact us directly). Our hosting provider also records basic technical data when you visit, such as your IP address, browser type and pages requested."
+        },
+        {
+          "heading": "Why we use it",
+          "body": "We use this information to reply to your enquiry and arrange a consultation, to send you the checklist you asked for and occasional updates if agreed, to keep a record of our correspondence, and to keep the website running and secure. We do not sell your personal data, and we do not use it for automated decision-making."
+        },
+        {
+          "heading": "Our legal basis",
+          "body": "We process personal data in line with the UAE Personal Data Protection Law (Federal Decree-Law No. 45 of 2021). We rely on your consent and on steps you ask us to take before a possible engagement, as well as legitimate business necessity to maintain records and secure the website."
+        },
+        {
+          "heading": "Who else handles it & how long we keep it",
+          "body": "We share personal data only with service providers that help us run the firm (such as email and website hosting providers) with appropriate security safeguards, or where required by law. We keep personal data only for as long as needed for these purposes or required by law."
+        },
+        {
+          "heading": "Your rights",
+          "body": "You can ask us to give you a copy of your personal data, correct inaccuracies, delete your data, stop or limit how we use it, or stop sending updates at any time by emailing info@veridion-me.com. If you are not satisfied with our response, you can contact the UAE Data Office."
+        },
+        {
+          "heading": "Cookies & Security",
+          "body": "This website does not use tracking or advertising cookies, and does not run analytics today. Your browser may store a small setting for language preference; it contains no personal data. The website is served over HTTPS; please avoid sending sensitive financial information through the contact form."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Website terms",
+      "lastUpdated": "Last updated: 16 November 2026 (Draft)",
+      "intro": "These terms apply to your use of this website. By using it, you agree to them.",
+      "sections": [
+        {
+          "heading": "About us",
+          "body": "This website is operated by Veridion Strategic Consulting FZCO, DSO-IFZA, IFZA Properties, Dubai Silicon Oasis, Dubai, UAE. Contact: info@veridion-me.com."
+        },
+        {
+          "heading": "Information only, not advice",
+          "body": "The content of this website is general information about our firm and services. It is not tax, legal, accounting or financial advice, and you should not rely on it as such. Tax rules and regulations change; please take advice on your own situation before acting. Using this website or contacting us does not create an adviser–client relationship. That relationship begins only when we both sign an engagement letter."
+        },
+        {
+          "heading": "Using this website & Intellectual property",
+          "body": "You may use this website for lawful purposes only. The content, design, text and wordmark on this website belong to Veridion Strategic Consulting FZCO or are used with permission. Please do not copy, republish or use our content commercially without our written permission."
+        },
+        {
+          "heading": "Limitation of liability",
+          "body": "We work to keep this website accurate and available, but we do not guarantee that it is complete, current or free of errors. To the extent the law allows, we are not liable for any loss arising from your use of, or reliance on, this website."
+        },
+        {
+          "heading": "Governing law",
+          "body": "These terms are governed by the laws of the United Arab Emirates as applied in the Emirate of Dubai. The courts of Dubai have jurisdiction over any dispute arising from them."
+        },
+        {
+          "heading": "Photography",
+          "body": "Local editorial photography sourced from Unsplash and Pexels under commercial-use licenses. Stock imagery is illustrative only and does not depict actual Veridion partners or employees."
+        }
+      ]
+    }
+  }
+}
