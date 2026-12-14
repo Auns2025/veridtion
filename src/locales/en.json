@@ -16,8 +16,8 @@
   },
   "hero": {
     "eyebrow": "Dubai, UAE · Strategic Finance & Business Advisory",
-    "headingLine1": "Make the right move,",
-    "headingLine2": "with a clearer view",
+    "headingLine1": "Make the right move,with a",
+    "headingLine2": " clearer view",
     "headingLine3": "of your finances.",
     "subtitle": "We plan and deliver with you: strategy, tax, controls and logistics for mid-sized and family businesses in the UAE.",
     "primaryCta": "Book a consultation",
@@ -154,7 +154,6 @@
   "about": {
     "eyebrow": "THE TEAM",
     "heading": "One team on every job.",
-    "draftNote": "Draft figures pending client approval: combined partner experience (50+ years in draft PDF vs. 24+ years in earlier prototype) and illustrative track-record metrics.",
     "principles": [
       {
         "title": "One team",
