@@ -10,8 +10,8 @@
   --color-muted: #687487;
   --color-border-subtle: #E7E2D7;
 
-  --font-display-en: "Cormorant Garamond", Georgia, serif;
-  --font-body-en: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display-en: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body-en: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-display-ar: "Noto Naskh Arabic", "IBM Plex Sans Arabic", serif;
   --font-body-ar: "IBM Plex Sans Arabic", sans-serif;
 }

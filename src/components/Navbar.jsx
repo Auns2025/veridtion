@@ -5,6 +5,7 @@ import { Menu, X, ArrowUpRight, ArrowUpLeft } from 'lucide-react';
 import LanguageSwitcher from './LanguageSwitcher';
 import { siteConfig } from '../config/siteConfig';
 import { EDITORIAL_EASE } from './MotionPrimitives';
+import logo from '../assets/images/Veridion Gold Accent Logo.png';
 
 const NAV_ITEMS = [
   { id: 'home', key: 'nav.home' },
@@ -87,20 +88,21 @@ export default function Navbar() {
         }`}
       >
         <div className="editorial-container flex items-center justify-between gap-4">
-          {/* Temporary Typographic Wordmark (no invented brand symbol) */}
+          {/* Logo */}
           <a
             href="#home"
             onClick={(e) => {
               e.preventDefault();
               scrollToSection('home');
             }}
-            className="group flex items-center gap-3 text-white shrink-0"
+            className="group flex items-center shrink-0"
             aria-label={siteConfig.companyName}
           >
-            <span className="h-5 w-[2px] bg-[#C9A85F] transition-transform duration-300 group-hover:scale-y-110" />
-            <span className="font-[Cormorant_Garamond] text-xl md:text-2xl font-semibold tracking-[0.22em] text-white">
-              {siteConfig.wordmark}
-            </span>
+            <img
+              src={logo}
+              alt={siteConfig.companyName}
+              className="h-8 md:h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+            />
           </a>
 
           {/* Desktop Navigation */}

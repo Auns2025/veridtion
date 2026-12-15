@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { ArrowUp } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
+import logo from '../assets/images/Veridion Gold Accent Logo.png';
 
 export default function Footer({ onOpenLegal, onSelectService }) {
   const { t } = useTranslation();
@@ -17,17 +18,17 @@ export default function Footer({ onOpenLegal, onSelectService }) {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-14 border-b border-white/15">
           {/* Brand & Tagline */}
           <div className="md:col-span-5 space-y-6">
-            <div className="flex items-center gap-3">
-              <span className="h-5 w-[2px] bg-[#C9A85F]" />
-              <span className="font-[Cormorant_Garamond] text-2xl font-semibold tracking-[0.22em] text-white">
-                {siteConfig.wordmark}
-              </span>
+            <div className="flex items-center">
+              <img
+                src={logo}
+                alt={siteConfig.companyName}
+                className="h-9 md:h-11 w-auto object-contain"
+              />
             </div>
 
             <p className="font-editorial text-2xl md:text-3xl text-white/90 whitespace-pre-line leading-snug">
               {t('footer.tagline')}
             </p>
-
           </div>
 
           {/* Navigation Links */}
