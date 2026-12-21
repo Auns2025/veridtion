@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { ArrowUp } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
-import logo from '../assets/images/Veridion Gold Accent Logo.png';
+import logo from '../assets/images/Veridion Gold Emblem Logo.png';
 
 export default function Footer({ onOpenLegal, onSelectService }) {
   const { t } = useTranslation();
@@ -22,7 +22,7 @@ export default function Footer({ onOpenLegal, onSelectService }) {
               <img
                 src={logo}
                 alt={siteConfig.companyName}
-                className="h-9 md:h-11 w-auto object-contain"
+                className="h-14 md:h-16 w-auto object-contain"
               />
             </div>
 

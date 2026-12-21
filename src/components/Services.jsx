@@ -10,8 +10,9 @@ import { EditorialReveal, EDITORIAL_EASE } from './MotionPrimitives';
 
 const SERVICE_IMAGES = {
   'strategy-finance': strategyImg,
-  'governance-controls': governanceImg,
+  'transactions-value': governanceImg,
   'tax-advisory': taxImg,
+  'finance-transformation': strategyImg,
   'logistics-supply-chain': logisticsImg,
 };
 

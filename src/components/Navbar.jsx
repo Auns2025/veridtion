@@ -5,7 +5,7 @@ import { Menu, X, ArrowUpRight, ArrowUpLeft } from 'lucide-react';
 import LanguageSwitcher from './LanguageSwitcher';
 import { siteConfig } from '../config/siteConfig';
 import { EDITORIAL_EASE } from './MotionPrimitives';
-import logo from '../assets/images/Veridion Gold Accent Logo.png';
+import logo from '../assets/images/Veridion Gold Emblem Logo.png';
 
 const NAV_ITEMS = [
   { id: 'home', key: 'nav.home' },
@@ -101,7 +101,7 @@ export default function Navbar() {
             <img
               src={logo}
               alt={siteConfig.companyName}
-              className="h-8 md:h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+              className="h-14 md:h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
             />
           </a>
 

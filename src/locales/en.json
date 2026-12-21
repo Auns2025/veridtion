@@ -15,181 +15,205 @@
     "skipToContent": "Skip to main content"
   },
   "hero": {
-    "eyebrow": "Dubai, UAE · Strategic Finance & Business Advisory",
-    "headingLine1": "Make the right move,with a",
-    "headingLine2": " clearer view",
-    "headingLine3": "of your finances.",
-    "subtitle": "We plan and deliver with you: strategy, tax, controls and logistics for mid-sized and family businesses in the UAE.",
+    "eyebrow": "Dubai, UAE · Strategic CFO & Finance Transformation",
+    "headingLine1": "Transform your",
+    "headingLine2": "finance function",
+    "headingLine3": "into a growth engine.",
+    "subtitle": "We work alongside owners and leadership teams to reshape finance—turning fragmented data and processes into clear decisions, stronger performance and sustainable growth.",
     "primaryCta": "Book a consultation",
     "secondaryCta": "Explore our services",
     "scrollCue": "Scroll to explore",
     "imageAlt": "Sheikh Zayed Road financial corridor and architectural skyline in Dubai, UAE"
   },
   "challenges": {
-    "eyebrow": "SOUND FAMILIAR?",
+    "eyebrow": "WHEN GROWTH OUTPACES FINANCE",
     "items": [
-      "Month-end takes weeks.",
-      "Cash keeps surprising you.",
-      "Nobody trusts the spreadsheets.",
-      "Corporate Tax feels like a risk."
+      "Growth decisions are made without a strong financial case.",
+      "The finance function cannot keep pace with the business.",
+      "Reporting, controls and systems do not support strategic action.",
+      "Leadership lacks a clear view of performance, risk and opportunity."
     ],
-    "conclusion": "We fix all four.",
+    "conclusion": "We transform finance from a constraint into an advantage.",
     "imageAlt": "Executive boardroom prepared for strategic financial review"
   },
   "outcomes": {
-    "eyebrow": "WHAT CHANGES",
-    "heading": "What you get out of it.",
-    "subtitle": "A finance function that can grow with your business.",
+    "eyebrow": "THE TRANSFORMATION",
+    "heading": "A finance function built for what comes next.",
+    "subtitle": "We align leadership, systems, people and processes so finance becomes a productive, trusted partner to the business.",
     "items": [
       {
         "number": "01",
-        "title": "Clearer financial visibility"
+        "title": "Confident strategic decisions"
       },
       {
         "number": "02",
-        "title": "Stronger accountability"
+        "title": "A high-performing finance team"
       },
       {
         "number": "03",
-        "title": "Less manual work"
+        "title": "Reliable performance insights"
       },
       {
         "number": "04",
-        "title": "Faster reporting"
+        "title": "Scalable systems and controls"
       },
       {
         "number": "05",
-        "title": "Better informed decisions"
+        "title": "Sustainable, measurable growth"
       }
     ]
   },
   "services": {
-    "eyebrow": "WHAT WE DO",
-    "heading": "Where we can help.",
-    "subtitle": "Start with the one that hurts most.",
+    "eyebrow": "HOW WE CREATE VALUE",
+    "heading": "Senior finance leadership. End-to-end transformation.",
+    "subtitle": "One integrated partner to turn strategy into action and capability into lasting performance.",
     "ctaLabel": "Book a consultation on this service",
     "items": [
       {
         "id": "strategy-finance",
         "number": "01",
-        "title": "Strategy & Finance",
-        "summary": "Budgets, forecasts, cash and reporting you can rely on. Including AI and automation for your finance team.",
+        "title": "Fractional CFO & Financial Leadership",
+        "summary": "Transform finance into a strategic business partner through senior financial leadership, executive decision support and organisational capability development.",
         "capabilities": [
-          "Strategic CFO advice",
-          "Budgets and forecasts",
-          "Cash flow and working capital",
-          "Finance processes and reporting",
-          "AI and automation"
+          "Strategic CFO leadership and business partnering",
+          "Board and investor decision support",
+          "Finance function development and transformation",
+          "Financial strategy and capital allocation",
+          "Finance team leadership and mentoring",
+          "Banking and treasury oversight"
         ],
         "imageAlt": "Senior leadership team reviewing financial forecasts and budgets in a boardroom"
       },
       {
-        "id": "governance-controls",
+        "id": "transactions-value",
         "number": "02",
-        "title": "Governance & Controls",
-        "summary": "Clear approvals and checks, so errors are caught early and auditors, banks and investors can rely on your numbers.",
+        "title": "Strategy, Transactions & Value Creation",
+        "summary": "Support critical business decisions, accelerate sustainable growth and strengthen long-term enterprise value.",
         "capabilities": [
-          "Internal controls",
-          "Risk management",
-          "Process improvement",
-          "SOX compliance",
-          "Financial reporting controls"
+          "Strategic financial planning and modelling",
+          "Business valuation and investment evaluation",
+          "Mergers and acquisitions support",
+          "Financial due diligence",
+          "Fundraising and investor readiness",
+          "GCC market entry and expansion",
+          "Family business succession and restructuring"
         ],
         "imageAlt": "Modern architectural glass and stone corporate towers in Dubai"
       },
       {
         "id": "tax-advisory",
         "number": "03",
-        "title": "Tax Advisory",
-        "summary": "Tax advisory and transfer pricing first, with UAE Corporate Tax and VAT compliance handled properly alongside.",
+        "title": "Performance, Governance & Tax",
+        "summary": "Build a performance-driven organisation through effective governance, commercial accountability and sustainable financial discipline.",
         "capabilities": [
-          "Tax advisory",
-          "Transfer pricing",
-          "Corporate Tax compliance",
-          "VAT registration and returns"
+          "Enterprise performance management",
+          "Profitability and commercial performance improvement",
+          "Strategic planning and forecasting",
+          "Governance and internal control frameworks",
+          "Resource and cost optimisation",
+          "Corporate Tax and VAT advisory",
+          "Transfer pricing and intercompany structuring",
+          "Tax returns through an FTA-registered tax agent where required"
         ],
         "imageAlt": "Dubai Downtown corporate architecture representing UAE regulatory and tax structuring"
       },
       {
-        "id": "logistics-supply-chain",
+        "id": "finance-transformation",
         "number": "04",
-        "title": "Logistics & Supply Chain",
-        "summary": "Lower transport, warehouse and stock costs, with better visibility across your regional supply chain.",
+        "title": "Finance Transformation & Digital Finance",
+        "summary": "Transform traditional finance departments into productive, proactive and technology-enabled functions that support strategic business decisions.",
         "capabilities": [
-          "Process optimisation",
-          "Cost reduction",
-          "Inventory and working capital",
-          "Network and route design",
-          "Supplier and carrier performance",
-          "Logistics automation"
+          "Finance operating model improvement",
+          "Finance process redesign and standardisation",
+          "ERP selection and implementation support",
+          "Business intelligence and management information systems",
+          "Reporting automation and practical AI",
+          "Multi-entity financial consolidation",
+          "Finance team productivity and capability development"
+        ],
+        "imageAlt": "Senior finance team transforming reporting processes and digital systems"
+      },
+      {
+        "id": "logistics-supply-chain",
+        "number": "05",
+        "title": "Logistics & Supply Chain",
+        "summary": "Align supply chain performance with commercial strategy, profitability and sustainable business growth.",
+        "capabilities": [
+          "Strategic supply chain optimisation",
+          "Landed-cost modelling and profitability analysis",
+          "Logistics network and route optimisation",
+          "Procurement governance",
+          "Freight and third-party logistics optimisation",
+          "Inventory and demand planning",
+          "Trade finance and supplier payment terms"
         ],
         "imageAlt": "International container terminal and gantry cranes handling freight logistics"
       }
     ]
   },
   "statement": {
-    "quote": "Your business needs advice that translates into action."
+    "quote": "We do not simply advise on finance. We transform the function, align it with the business and build capability that lasts."
   },
   "approach": {
-    "eyebrow": "HOW WE WORK",
-    "heading": "Three steps, start to finish.",
+    "eyebrow": "FROM DIAGNOSIS TO LASTING CHANGE",
+    "heading": "A practical transformation, built with your team.",
     "steps": [
       {
         "number": "01",
-        "title": "We listen first",
-        "description": "We learn your numbers and agree what matters most."
+        "title": "Set the Direction",
+        "description": "Assess the existing finance function, identify strategic capability gaps and establish a transformation roadmap aligned with business objectives."
       },
       {
         "number": "02",
-        "title": "We build it with you",
-        "description": "Tools, processes and workflows, set up with your team."
+        "title": "Build the Capability",
+        "description": "Strengthen finance leadership, organisational processes, team capabilities, governance and digital systems to create a more productive finance function."
       },
       {
         "number": "03",
-        "title": "We make it stick",
-        "description": "We train, hand over and check progress. Support stays if you need it."
+        "title": "Deliver Lasting Performance",
+        "description": "Embed sustainable improvements, strengthen business partnering and enable the internal finance team to support long-term organisational performance."
       }
     ]
   },
   "about": {
     "eyebrow": "THE TEAM",
-    "heading": "One team on every job.",
+    "heading": "Senior leadership, accountable for transformation.",
     "principles": [
       {
-        "title": "One team",
-        "description": "You are not passed between specialists. The whole team works on your business."
+        "title": "Corporate finance leadership",
+        "description": "Our leadership brings practical experience from senior regional CFO and finance roles, applying corporate discipline to growing businesses."
       },
       {
-        "title": "Partner-led",
-        "description": "A founding partner leads your work from the first call."
+        "title": "Finance transformation expertise",
+        "description": "We have led finance transformation following organisational mergers, including FP&A redesign, governance, reporting and digital finance programmes."
       },
       {
-        "title": "Hands-on",
-        "description": "We build it with your team and stay until it runs without us."
+        "title": "Regional perspective",
+        "description": "We combine cross-regional leadership experience with hands-on knowledge of finance systems, performance management and team capability development."
       }
     ],
     "metrics": [
       {
-        "value": "50+",
-        "label": "years of combined finance leadership between the partners",
-        "detail": "Note: combined experience across founding partners (draft figure pending client approval)."
+        "value": "24+",
+        "label": "Years of finance and business leadership",
+        "detail": "Hands-on leadership experience across multinational and regional businesses."
       },
       {
         "value": "5 regions",
         "label": "Africa, the Middle East, India, Europe, Oceania",
-        "detail": "Regional and international operational experience."
+        "detail": "Leadership career experience across regions. Primary target markets are the UAE and GCC."
       }
     ],
-    "sectorsLabel": "Sector Experience",
-    "sectors": "Automotive, pharmaceutical and heavy industry",
+    "sectorsLabel": "Primary Markets",
+    "sectors": "United Arab Emirates and the wider GCC",
     "credentialsLabel": "Professional Qualifications",
-    "credentials": "MBA (Finance) · US CMA · CAPM · FPAC · FMVA · M.Phil (Commerce) · UAE Corporate Tax Diploma (PwC Academy Middle East) · London Business School executive education",
+    "credentials": "MBA (Finance) · FPAC · FMVA · CAPM · London Business School Sustainability Leadership",
     "imageAlt": "Boardroom collaboration representing Veridion's partner-led advisory approach (stock photography)"
   },
   "resource": {
     "eyebrow": "FREE RESOURCE",
     "heading": "UAE Corporate Tax & VAT readiness checklist.",
-    "subtitle": "The questions to check before your next registration or filing.",
+    "subtitle": "Use this UAE Corporate Tax and VAT checklist to strengthen tax governance, protect business resilience and support sustainable growth.",
     "demoBadge": "Interactive Demonstration",
     "nameLabel": "Name",
     "namePlaceholder": "Your full name",
@@ -216,35 +240,39 @@
     "items": [
       {
         "question": "Who does Veridion work with?",
-        "answer": "Mid-sized and family businesses in the UAE that have outgrown their spreadsheets and want clearer numbers, tighter controls and tax done properly."
+        "answer": "Growing mid-sized and family businesses in the UAE that need to transform their finance function for the next stage of growth, enter new markets or prepare for investment, succession or sale."
       },
       {
         "question": "What happens first?",
-        "answer": "Step one is a 30-minute call with a partner, with no obligation. We listen to your priorities and agree what matters most before any engagement starts."
+        "answer": "We begin with a focused discussion of your strategic priorities and existing finance function, then establish the role and capabilities required from a CFO-led engagement."
       },
       {
         "question": "Who will I speak with?",
-        "answer": "A partner, directly. A founding partner leads every engagement, and the whole team works on it with them."
+        "answer": "A senior partner leads the engagement and remains accountable for its direction, working alongside a dedicated team experienced in CFO leadership and finance transformation."
       },
       {
         "question": "Which areas do you cover?",
-        "answer": "Four: strategy and finance (CFO advice, budgets, cash flow, reporting, automation), governance and controls, tax (advisory, transfer pricing, corporate tax and VAT), and logistics."
+        "answer": "Fractional CFO and financial leadership, strategy and transactions, performance governance and tax, finance transformation and digital finance, and logistics and supply chain."
       },
       {
         "question": "Can you help with UAE Corporate Tax and VAT?",
-        "answer": "Yes: registration, compliance, and structuring questions such as free zone or mainland. One of our partners holds the UAE Corporate Tax Diploma from PwC Academy Middle East, and our free readiness checklist covers the questions to check before your next registration or filing."
+        "answer": "Yes: registration, compliance and structuring, including free zone and mainland considerations. Our UAE Corporate Tax and VAT readiness checklist provides the questions to check before registration or filing."
       },
       {
         "question": "Do you only advise, or also implement?",
-        "answer": "Both. We build the tools, processes and workflows with your team, help them start using them, and stay until it runs without us."
+        "answer": "We provide board-level advice and hands-on implementation. We improve the operating model, systems and team capability with your people, and build a sustainable capability that remains after the engagement."
       },
       {
         "question": "Can you help us use AI in our finance work?",
-        "answer": "Yes. We find the manual work that AI and automation can take over, such as reconciliations, reporting and forecasting, and set it up with your team. A person always reviews the output."
+        "answer": "Yes. We identify practical opportunities to automate reporting, planning and routine processing as part of a wider finance operating-model transformation, with appropriate controls and human review."
       },
       {
-        "question": "Do you support SOX compliance?",
-        "answer": "Yes. We set up and document the controls over your financial reporting, so auditors, banks and investors can rely on your numbers. We cover internal control, process control and SOX together."
+        "question": "How is fractional CFO leadership different from accounting?",
+        "answer": "Accounting records and reports activity; CFO leadership uses financial insight to shape strategy, allocate capital, improve performance and transform the finance function into a trusted business partner."
+      },
+      {
+        "question": "How flexible are your engagements?",
+        "answer": "Engagements can be structured as ongoing fractional CFO retainers, fixed-scope transformation projects, transaction support or interim CFO coverage, depending on the level and timing of leadership required."
       },
       {
         "question": "Do you advise on transfer pricing?",
@@ -275,9 +303,10 @@
     "workEmailPlaceholder": "name@company.com",
     "serviceLabel": "Service of interest",
     "serviceOptions": {
-      "strategy-finance": "Strategy & Finance",
-      "governance-controls": "Governance & Controls",
-      "tax-advisory": "Tax Advisory",
+      "strategy-finance": "Fractional CFO & Financial Leadership",
+      "transactions-value": "Strategy, Transactions & Value Creation",
+      "tax-advisory": "Performance, Governance & Tax",
+      "finance-transformation": "Finance Transformation & Digital Finance",
       "logistics-supply-chain": "Logistics & Supply Chain",
       "general": "General Advisory / Not sure yet"
     },

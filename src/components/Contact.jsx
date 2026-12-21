@@ -56,8 +56,9 @@ export default function Contact({ selectedService, onOpenPrivacy }) {
 
   const serviceKeys = [
     'strategy-finance',
-    'governance-controls',
+    'transactions-value',
     'tax-advisory',
+    'finance-transformation',
     'logistics-supply-chain',
     'general',
   ];
